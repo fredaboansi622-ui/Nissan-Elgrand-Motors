@@ -1,0 +1,32 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "E4E8Y05RwplOGtX8TmdL3"
+uri = "file://artifacts/elgrand-motors/public/hero-bg.png"
+type = "image"
+title = "Hero background Nissan Elgrand"
+
+[[generated]]
+id = "vL2VIRUQtrLKhVyf9C349"
+uri = "file://artifacts/elgrand-motors/public/about-showroom.png"
+type = "image"
+title = "Showroom team"
+
+[[generated]]
+id = "YA0i076w7WXRVEbyArIeV"
+uri = "file://artifacts/elgrand-motors/public/import-ship.png"
+type = "image"
+title = "Import process ship"
+
+[[generated]]
+id = "7VkPllPboLAjZ3MZK2BuK"
+uri = "file://artifacts/elgrand-motors/public/vehicle-white.png"
+type = "image"
+title = "Nissan Elgrand White"
+
+[[generated]]
+id = "1OWLIaOUb8PaTQ5i3wPKO"
+uri = "file://artifacts/elgrand-motors/public/vehicle-black.png"
+type = "image"
+title = "Nissan Elgrand Black"

@@ -1,0 +1,162 @@
+THE EXCELLENT NISSAN ELGRAND MOTORS
+
+Create a modern, premium, mobile-friendly car dealership website called THE EXCELLENT NISSAN ELGRAND MOTORS that specializes in importing 2014 Nissan Elgrand luxury MPVs from Japan to Ghana.
+
+The website should have a high-end Japanese automotive marketplace design with a clean white, black, and orange color scheme, glassmorphism effects, smooth animations, and a professional luxury dealership appearance.
+
+Hero Section
+
+Create a stunning homepage hero section featuring:
+
+* A 2014 Nissan Elgrand displayed prominently
+* Background showing shipping from Japan to Ghana
+* Large headline:
+    “Import Your Dream Nissan Elgrand From Japan To Ghana”
+* Call-to-action buttons:
+    * View Available Cars
+    * Reserve Now
+    * Contact on WhatsApp
+
+Vehicle Inventory
+
+Display multiple 2014 Nissan Elgrand variants and trims.
+
+Each vehicle card should contain:
+
+* High-quality exterior images
+* High-quality interior images
+* Vehicle name and trim
+* Price: GH₵70,000
+* Mileage
+* Fuel type
+* Engine size
+* Transmission
+* Seating capacity
+* Safety features
+* Vehicle condition
+* Import status
+* Estimated delivery timeline to Ghana
+* Reserve Vehicle button
+
+Vehicle Details Page
+
+Each vehicle should have a dedicated page containing:
+
+* Large image gallery
+* Exterior photos
+* Interior photos
+* Dashboard photos
+* Seat photos
+* Engine photos
+* 360° interior viewer
+* Full specifications table
+* Import information
+* Reserve button
+* WhatsApp inquiry button
+
+Total Price Calculator
+
+Build a calculator where customers can:
+
+* Select Nissan Elgrand model
+* View vehicle price
+* Shipping cost = FREE
+* Registration fee = FREE
+* Display notice:
+    “Customer only pays Ghana import duty.”
+* Automatically calculate final total cost in Ghana Cedis (GH₵)
+
+Import Process Page
+
+Create a step-by-step import process:
+
+1. Choose Vehicle
+2. Reserve Vehicle
+3. Vehicle Exported From Japan
+4. Vehicle Arrives In Ghana
+5. Customer Pays Import Duty
+6. Vehicle Released To Customer
+
+About Us Page
+
+Include:
+
+* Company introduction
+* Mission statement
+* Why choose us
+* Years of experience
+* Customer satisfaction statistics
+
+Contact Page
+
+Include:
+
+* Contact form
+* WhatsApp button
+* Email address
+* Phone number
+* Business hours
+* Google Maps location in Ghana
+
+Customer Reviews
+
+Create a testimonial section showing:
+
+* Customer photos
+* Customer names
+* Review ratings
+* Success stories
+
+Admin Dashboard
+
+Allow administrators to:
+
+* Add new vehicles
+* Edit vehicle listings
+* Delete listings
+* Upload photos
+* Manage reservations
+* View customer inquiries
+* View website analytics
+
+Technical Requirements
+
+Frontend
+
+* Next.js
+* React.js
+* Tailwind CSS
+* Responsive design
+* Dark/Light mode
+* Smooth animations
+* Search functionality
+* Advanced filtering
+* Fast page loading
+
+Backend
+
+* Node.js
+* Express.js
+* MongoDB
+* Secure authentication
+* REST API
+* Admin management system
+* Inquiry management system
+
+Extra Features
+
+* Floating WhatsApp chat button
+* Live exchange rate converter
+* FAQ section
+* AI chatbot assistant
+* Newsletter subscription
+* SEO optimization
+* Social media integration
+* Car availability status
+* Financing options
+
+Design Inspiration
+
+The website should resemble premium Japanese vehicle export websites and luxury dealership platforms while maintaining a modern, trustworthy, and professional appearance for customers in Ghana.
+
+The final website should feel luxurious, fast, trustworthy, mobile-friendly, and optimized for converting visitors into customers.

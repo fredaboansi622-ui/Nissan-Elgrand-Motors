@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Elgrand Motors"
+version = "1.0.0"
+id = "artifacts/elgrand-motors"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22612
+
+[services.development]
+run = "pnpm --filter @workspace/elgrand-motors run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/elgrand-motors", "run", "build" ]
+publicDir = "artifacts/elgrand-motors/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22612"
+BASE_PATH = "/"
