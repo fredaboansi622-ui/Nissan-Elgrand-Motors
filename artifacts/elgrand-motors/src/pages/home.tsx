@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { useListVehicles, useListReviews } from "@workspace/api-client-react";
 import { ArrowRight, ShieldCheck, Ship, BadgeCheck, CheckCircle2, Phone, MessageCircle, Star, Fuel, Settings, Users, Gauge } from "lucide-react";
 
-const PLACEHOLDER = "/elgrand-card.png";
+const PLACEHOLDER = "/elgrand-exterior-front.jpeg";
 
 const importSteps = [
   { num: "01", title: "Choose Vehicle", desc: "Browse our verified inventory" },
@@ -29,9 +29,9 @@ export default function Home() {
           <div className="absolute inset-0 bg-[#0f0f0f] z-0" />
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_70%_50%,_#1a1a1a_0%,_#0a0a0a_70%)] z-0" />
           <img
-            src="/elgrand-hero.png"
+            src="/elgrand-exterior-rear-dusk.jpeg"
             alt=""
-            className="absolute inset-0 w-full h-full object-cover opacity-60 z-0"
+            className="absolute inset-0 w-full h-full object-cover opacity-80 z-0"
             style={{ transform: "scale(1.05)" }}
           />
           <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/30 to-black/70 z-10" />
@@ -188,6 +188,90 @@ export default function Home() {
           <div className="mt-8 text-center md:hidden">
             <Button asChild className="bg-primary text-primary-foreground">
               <Link href="/vehicles">View All Inventory</Link>
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      {/* Photo Gallery */}
+      <section className="py-24 bg-muted/40">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-12">
+            <span className="text-primary uppercase tracking-widest text-xs font-bold block mb-2">Real Photos — Actual Vehicles</span>
+            <h2 className="text-3xl md:text-5xl font-serif font-bold mb-3">Exterior &amp; Interior</h2>
+            <p className="text-muted-foreground text-lg max-w-xl mx-auto">
+              Every photo is taken at our Japan partner yard — what you see is exactly what you get.
+            </p>
+          </div>
+
+          {/* Exterior */}
+          <h3 className="text-xl font-serif font-bold mb-4 flex items-center gap-2">
+            <span className="w-6 h-0.5 bg-primary inline-block" /> Exterior
+          </h3>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-10">
+            {[
+              { src: "/elgrand-exterior-front.jpeg", label: "Front View" },
+              { src: "/elgrand-exterior-rear.jpeg", label: "Rear View" },
+              { src: "/elgrand-exterior-rear-dusk.jpeg", label: "Side & Rear" },
+              { src: "/elgrand-exterior-side.jpeg", label: "Side Profile" },
+            ].map((photo, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, scale: 0.96 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.08 }}
+                className="group relative aspect-[4/3] rounded-xl overflow-hidden bg-muted shadow-md cursor-pointer"
+              >
+                <img
+                  src={photo.src}
+                  alt={photo.label}
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-3 translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                  <p className="text-white text-xs font-bold uppercase tracking-wide">{photo.label}</p>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+
+          {/* Interior */}
+          <h3 className="text-xl font-serif font-bold mb-4 flex items-center gap-2">
+            <span className="w-6 h-0.5 bg-primary inline-block" /> Interior
+          </h3>
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3">
+            {[
+              { src: "/elgrand-interior-dashboard.jpeg", label: "Dashboard" },
+              { src: "/elgrand-interior-cockpit.jpeg", label: "Full Cockpit" },
+              { src: "/elgrand-interior-seats.jpeg", label: "Captain Seats" },
+              { src: "/elgrand-interior-rear-seats.jpeg", label: "Rear Seating" },
+              { src: "/elgrand-interior-side.jpeg", label: "Side Detail" },
+            ].map((photo, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, scale: 0.96 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.08 }}
+                className="group relative aspect-[4/3] rounded-xl overflow-hidden bg-muted shadow-md cursor-pointer"
+              >
+                <img
+                  src={photo.src}
+                  alt={photo.label}
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-3 translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                  <p className="text-white text-xs font-bold uppercase tracking-wide">{photo.label}</p>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+
+          <div className="text-center mt-10">
+            <Button asChild className="bg-primary text-primary-foreground">
+              <Link href="/vehicles" className="flex items-center gap-2">
+                View All Vehicles &amp; Reserve <ArrowRight className="w-4 h-4" />
+              </Link>
             </Button>
           </div>
         </div>

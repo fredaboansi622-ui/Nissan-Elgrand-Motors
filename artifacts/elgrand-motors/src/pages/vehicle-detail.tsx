@@ -11,7 +11,7 @@ import { Phone, MessageCircle, ChevronLeft, ChevronRight, Fuel, Settings, Users,
 import { Link } from "wouter";
 import { useToast } from "@/hooks/use-toast";
 
-const PLACEHOLDER = "/elgrand-card.png";
+const PLACEHOLDER = "/elgrand-exterior-front.jpeg";
 
 export default function VehicleDetail() {
   const { id } = useParams<{ id: string }>();
