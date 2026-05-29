@@ -30,3 +30,15 @@ id = "1OWLIaOUb8PaTQ5i3wPKO"
 uri = "file://artifacts/elgrand-motors/public/vehicle-black.png"
 type = "image"
 title = "Nissan Elgrand Black"
+
+[[generated]]
+id = "xd0oSUreG11FsstMm2Iyy"
+uri = "file://artifacts/elgrand-motors/public/elgrand-hero.png"
+type = "image"
+title = "elgrand hero"
+
+[[generated]]
+id = "MXXlpFi8ILezzVEFIFh5r"
+uri = "file://artifacts/elgrand-motors/public/elgrand-card.png"
+type = "image"
+title = "elgrand card"

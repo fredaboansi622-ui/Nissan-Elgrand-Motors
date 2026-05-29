@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { useListVehicles, useListReviews } from "@workspace/api-client-react";
 import { ArrowRight, ShieldCheck, Ship, BadgeCheck, CheckCircle2, Phone, MessageCircle, Star, Fuel, Settings, Users, Gauge } from "lucide-react";
 
-const PLACEHOLDER = "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=800&q=80";
+const PLACEHOLDER = "/elgrand-card.png";
 
 const importSteps = [
   { num: "01", title: "Choose Vehicle", desc: "Browse our verified inventory" },
@@ -25,12 +25,16 @@ export default function Home() {
     <div className="w-full overflow-hidden">
       {/* Hero Section */}
       <section className="relative min-h-[92vh] flex items-center justify-center">
-        <div className="absolute inset-0 z-0">
-          <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/80 z-10" />
-          <div
-            className="w-full h-full bg-[url('https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=1600&q=90')] bg-cover bg-center"
+        <div className="absolute inset-0 z-0 overflow-hidden">
+          <div className="absolute inset-0 bg-[#0f0f0f] z-0" />
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_70%_50%,_#1a1a1a_0%,_#0a0a0a_70%)] z-0" />
+          <img
+            src="/elgrand-hero.png"
+            alt=""
+            className="absolute inset-0 w-full h-full object-cover opacity-60 z-0"
             style={{ transform: "scale(1.05)" }}
           />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/30 to-black/70 z-10" />
         </div>
         
         <div className="container mx-auto px-4 z-20 text-center text-white pt-24 pb-16">

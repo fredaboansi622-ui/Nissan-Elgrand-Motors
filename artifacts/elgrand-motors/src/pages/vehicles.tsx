@@ -8,7 +8,7 @@ import { Input } from "@/components/ui/input";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Phone, MessageCircle, Search, Fuel, Settings, Users, Gauge } from "lucide-react";
 
-const PLACEHOLDER = "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=800&q=80";
+const PLACEHOLDER = "/elgrand-card.png";
 
 function VehicleCard({ vehicle, index }: { vehicle: any; index: number }) {
   const statusColor: Record<string, string> = {

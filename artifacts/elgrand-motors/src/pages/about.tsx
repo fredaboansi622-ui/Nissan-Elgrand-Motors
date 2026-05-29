@@ -33,11 +33,6 @@ const reasons = [
   },
 ];
 
-const teamMembers = [
-  { name: "Emmanuel Asare", role: "Managing Director & Founder", location: "Accra, Ghana" },
-  { name: "Hiroshi Tanaka", role: "Japan Procurement Partner", location: "Osaka, Japan" },
-  { name: "Abena Darko", role: "Customer Relations Manager", location: "Accra, Ghana" },
-];
 
 export default function About() {
   return (
@@ -114,33 +109,6 @@ export default function About() {
               </motion.div>
             ))}
           </div>
-        </div>
-      </div>
-
-      {/* Team */}
-      <div className="container mx-auto px-4 py-20">
-        <h2 className="text-3xl md:text-5xl font-serif font-bold text-center mb-4">Our Team</h2>
-        <p className="text-center text-muted-foreground mb-12 max-w-xl mx-auto">
-          A dedicated team across Ghana and Japan working to make your Elgrand import journey flawless.
-        </p>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-3xl mx-auto">
-          {teamMembers.map((member, i) => (
-            <motion.div
-              key={i}
-              initial={{ opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: i * 0.1 }}
-              className="bg-card border border-border rounded-2xl p-8 text-center"
-            >
-              <div className="w-20 h-20 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Users className="w-8 h-8 text-primary" />
-              </div>
-              <h3 className="font-serif font-bold text-lg mb-1">{member.name}</h3>
-              <p className="text-primary text-sm font-medium mb-1">{member.role}</p>
-              <p className="text-muted-foreground text-sm">{member.location}</p>
-            </motion.div>
-          ))}
         </div>
       </div>
 
