@@ -46,7 +46,7 @@ export default function About() {
                 Our Story
               </span>
               <h1 className="text-4xl md:text-6xl font-serif font-bold mb-6 leading-tight">
-                The Excellent Nissan Elgrand Motors
+                The Boansi Motors.com
               </h1>
               <p className="text-muted-foreground text-lg leading-relaxed mb-6">
                 We are Ghana's dedicated specialists in importing the legendary 2014 Nissan Elgrand luxury MPV directly from Japan. Founded on the belief that every Ghanaian family deserves access to world-class Japanese automotive engineering at a fair and transparent price.

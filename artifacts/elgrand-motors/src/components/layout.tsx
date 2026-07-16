@@ -39,10 +39,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <div className="container mx-auto px-4 h-20 flex items-center justify-between">
           <Link href="/" className="flex flex-col">
             <span className="font-serif font-bold text-xl md:text-2xl leading-none uppercase tracking-wider">
-              The Excellent
+              The Boansi
             </span>
             <span className="text-primary font-bold text-sm tracking-widest">
-              Nissan Elgrand Motors
+              Motors.com
             </span>
           </Link>
 
@@ -113,10 +113,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <div className="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-12">
           <div>
             <span className="font-serif font-bold text-2xl uppercase tracking-wider block mb-2">
-              The Excellent
+              The Boansi
             </span>
             <span className="text-primary font-bold text-sm tracking-widest block mb-6">
-              Nissan Elgrand Motors
+              Motors.com
             </span>
             <p className="text-muted-foreground mb-6 max-w-sm">
               The premier importer of luxury Nissan Elgrand MPVs from Japan to Ghana. Delivering excellence, reliability, and unparalleled luxury.
@@ -147,7 +147,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
           </div>
         </div>
         <div className="container mx-auto px-4 mt-12 pt-8 border-t border-white/10 text-center text-muted-foreground text-sm">
-          &copy; {new Date().getFullYear()} The Excellent Nissan Elgrand Motors. All rights reserved.
+          &copy; {new Date().getFullYear()} The Boansi Motors.com. All rights reserved.
         </div>
       </footer>
 
